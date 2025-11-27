@@ -1,0 +1,105 @@
+/* style.css - CSS chung cho cả 3 bài tập */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+header,
+footer {
+    background: #834d4d;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+}
+
+/* Carousel */
+.carousel {
+    position: relative;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.carousel img {
+    width: 100%;
+    display: block;
+    transition: 0.5s ease-in-out;
+}
+
+.carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(138, 110, 110, 0.5);
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#prev {
+    left: 10px;
+}
+
+#next {
+    right: 10px;
+}
+
+/* Todo List */
+#taskInput {
+    padding: 5px;
+    width: 70%;
+}
+
+#addBtn {
+    padding: 5px 10px;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 5px;
+}
+
+#taskList li {
+    padding: 5px;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+}
+
+/* Game đoán số */
+#confetti {
+    font-size: 2em;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.about-me img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 40px;
+    object-fit: cover;
+}
